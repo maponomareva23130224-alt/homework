@@ -1,0 +1,23 @@
+ef doc_name_by_doc_number( ):
+  found = False
+  number = input('Введите номер документа:')
+  for dic in documents:
+    if 'number' in dic.keys() and dic['number'] == number:
+      return(f'Владелец документа:',dic['name'])
+      found = True
+      break
+
+      if not found:
+       return('Документ не найден')
+
+while True:
+  print('Введите команду')
+  command = input('Введите команду')
+
+  if command == 'p':
+    print(doc_name_by_doc_number( ))
+  elif command == 'q':
+    print('Программа остановлена')
+    break
+  else:
+    break
